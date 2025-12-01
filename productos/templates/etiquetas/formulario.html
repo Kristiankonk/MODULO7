@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{% if etiqueta %}Editar{% else %}Crear{% endif %} Etiqueta</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <button type="submit" class="btn btn-success">
+        {% if etiqueta %}Actualizar{% else %}Guardar{% endif %}
+    </button>
+    <a href="{% url 'lista_etiquetas' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Eliminar Etiqueta</h1>
+
+<p>¿Seguro que deseas eliminar la etiqueta <strong>{{ etiqueta.nombre }}</strong>?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button class="btn btn-danger">Eliminar</button>
+    <a href="{% url 'lista_etiquetas' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}

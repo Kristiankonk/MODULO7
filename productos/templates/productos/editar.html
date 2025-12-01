@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Editar Producto</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    <h4>Datos del producto</h4>
+    {{ form_producto.as_p }}
+
+    <h4>Detalles del producto</h4>
+    {{ form_detalle.as_p }}
+
+    <button type="submit" class="btn btn-primary">Actualizar</button>
+    <a href="{% url 'detalle_producto' producto.id %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}

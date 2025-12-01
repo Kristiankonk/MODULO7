@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Bienvenido al gestor de productos</h1>
+<p>Desde aquí puedes administrar productos, categorías y etiquetas.</p>
+
+<ul>
+  <li><a href="{% url 'lista_productos' %}">Ver productos</a></li>
+  <li><a href="{% url 'lista_categorias' %}">Ver categorías</a></li>
+  <li><a href="{% url 'lista_etiquetas' %}">Ver etiquetas</a></li>
+</ul>
+{% endblock %}
